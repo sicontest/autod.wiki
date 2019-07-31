@@ -1,0 +1,18 @@
+car_controls.steering = 0
+car_controls.throttle = 1
+car_controls.brake = 0
+t_steering = car_controls.steering
+t_throttle = car_controls.throttle
+t_brake = car_controls.brake
+_down_throttle = 0
+_speed_level = 1
+_collided = sensing_info.collided
+if _collided:
+t_throttle = -1
+print("후진")
+if not sensing_info.moving_forward:
+print("역주행하고있다")
+if sensing_info.to_middle >= 0:
+t_steering = 1
+else:
+t_steering = -1
