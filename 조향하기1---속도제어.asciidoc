@@ -1,0 +1,19 @@
+full_throttle = True
+emergency_brake = False #급브레이크
+for i in range(road_ran):
+f_road = abs(sensing_info.track_forward_angles[i])
+if f_road > 50 :
+full_throttle = False
+if f_road > 90 :
+emergency_brake = True
+break
+if full_throttle == False:
+if sensing_info.speed > 130:
+set_throttle = 0.5
+if sensing_info.speed > 120:
+set_brake = 1
+if emergency_brake == True:
+if set_steering > 0 :
+set_steering = set_steering + 0.3
+else :
+set_steering = set_steering - 0.3
