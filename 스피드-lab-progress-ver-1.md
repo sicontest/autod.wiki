@@ -1,6 +1,6 @@
         ## lap_progress에 따라 구분
         ## 번호는 나무위키 그랑프리서킷 코너번호
-        if self.track_type == 2 : # Austria, 4.318 km, 코너 8개, 레코드 1.05.619
+        if self.track_type == 2 : # Austria, 4.318 km, 코너 8개, 레코드 01:41:93
             ## 1
             if 8.37 <= sensing_info.lap_progress <= 8.6 : throttle = 1; brake = 0
             ## 2
@@ -18,7 +18,7 @@
             if 85.12 <= sensing_info.lap_progress <= 86.51 : throttle = 1; brake = 0
             ## 8
             if 90.7 <= sensing_info.lap_progress <= 94.23 : throttle = 1; brake = 0
-        elif self.track_type == 4 : # Bahrain, 5.412 km, 코너 15개, 레코드 1:31.447
+        elif self.track_type == 4 : # Bahrain, 5.412 km, 코너 15개, 레코드 02:10:06
             ## 1
             if sensing_info.speed > 80 and 7.14 <= sensing_info.lap_progress <= 8.14 : throttle = -1; brake = 1
             if 8.71 <= sensing_info.lap_progress <= 8.9 : throttle = 1; brake = 0
@@ -52,7 +52,7 @@
             if 88.07 <= sensing_info.lap_progress <= 88.26 : throttle = 1; brake = 0
             ## 15
             if 88.45 <= sensing_info.lap_progress <= 89.58 : throttle = 1; brake = 0
-        elif self.track_type == 6:  # Germany(호켄하임링), 4.574 km, 코너 16개, 레코드 1:13.780
+        elif self.track_type == 6:  # Germany(호켄하임링), 4.574 km, 코너 16개, 레코드 01:53:87
             ## 1
             if sensing_info.speed > 120 and 5.05 <= sensing_info.lap_progress <= 5.71 : throttle = -1; brake = 1
             if 6.15 <= sensing_info.lap_progress <= 6.37 : throttle = 1; brake = 0
@@ -88,7 +88,7 @@
             ## 16
             if sensing_info.speed > 160 and 92.63 <= sensing_info.lap_progress <= 93.63 : throttle = -1; brake = 1
             if 95.16 <= sensing_info.lap_progress <= 95.82 : throttle = 1; brake = 0
-        elif self.track_type == 1:  # China, 5.451 km, 코너 16개, 레코드 1:31.095
+        elif self.track_type == 1:  # China, 5.451 km, 코너 16개, 레코드 02:18:66
             ## 2
             if sensing_info.speed > 110 and 10.22 <= sensing_info.lap_progress <= 11.31: throttle = 0; brake = 0.001
             ## 3 - 4
@@ -121,7 +121,7 @@
             ## 16
             if sensing_info.speed > 110 and 91.24 <= sensing_info.lap_progress <= 92.34 : throttle = -1; brake = 1
             if 92.88 <= sensing_info.lap_progress <= 93.07 : throttle = 1; brake = 0
-        elif self.track_type == 5:  # Malaysia, 5.543 km, 코너 15개, 레코드 1:34.080
+        elif self.track_type == 5:  # Malaysia, 5.543 km, 코너 15개, 레코드 02:22:69
             ## 1
             if sensing_info.speed > 140 and 9.91 <= sensing_info.lap_progress <= 11.35 : throttle = -1; brake = 1
             if 12.61 <= sensing_info.lap_progress <= 13.51 : throttle = 1; brake = 0
@@ -150,7 +150,7 @@
             ## 15
             if sensing_info.speed > 130 and 91.17 <= sensing_info.lap_progress <= 92.97 : throttle = -1; brake = 1
             if 94.59 <= sensing_info.lap_progress <= 95.86 : throttle = 1; brake = 0
-        elif self.track_type == 3:  # Spain(F1), 4.655 km, 코너 16개, 레코드 1:15.406
+        elif self.track_type == 3:  # Spain(F1), 4.655 km, 코너 16개, 레코드 03:10:67
             ## 1
             if sensing_info.speed > 90 and 6.73 <= sensing_info.lap_progress <= 7.85 : throttle = -1; brake = 1
             if sensing_info.speed > 100 and 56.09 <= sensing_info.lap_progress <= 57.85: throttle = -1; brake = 1
